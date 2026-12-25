@@ -1,0 +1,29 @@
+aid: getfacade-ai
+name: GetFacade
+description: 'GetFacade is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/getfacade-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-25'
+modified: '2026-12-25'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://getfacade.ai/
+- type: Documentation
+  url: https://getfacade.ai/agents
+x-submission-notes: 'OWNER SUBMISSION. OpenAPI: https://getfacade.ai/openapi/agent-api.yaml. MCP server:
+  https://app.getfacade.ai/mcp. llms.txt: https://getfacade.ai/llms.txt. REST API for exterior design
+  of a real house: create a building, upload a photo, start a design, order a cost estimate or a PDF album.'
+x-submission-probe: 12-25 root 200, invented path 404; OpenAPI YAML 200; MCP 401
