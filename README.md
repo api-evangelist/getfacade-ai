@@ -64,5 +64,158 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GetFacade is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://getfacade.ai/
+GetFacade provides AI-powered exterior design for real houses. Users upload a photo of their home, specify desired changes, and the platform generates realistic redesigns, material lists, cost estimates, and detailed PDF albums for contractors. The service supports multiple languages, offers free initial designs, and paid plans for homeowners, contractors, and professionals, ensuring construction‑ready specifications without needing architectural software.
+
+**Areas:** Company · AI · Architecture · RealEstate · Design
+
+## GetFacade on APIs.io
+
+Everything profiled for GetFacade is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getfacade-ai/](https://apis.io/providers/getfacade-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [GetFacade Account API](https://apis.io/apis/getfacade-ai/getfacade-ai-account-api/) — The account behind the key. Its language, and the capabilities it holds.
+- [GetFacade Albums API](https://apis.io/apis/getfacade-ai/getfacade-ai-albums-api/) — The PDF album (blueprint document). The design documented for the crew that builds it, with materials, build-up and norms.
+- [GetFacade Buildings API](https://apis.io/apis/getfacade-ai/getfacade-ai-buildings-api/) — Houses the agent designs. Everything else hangs off a building.
+- [GetFacade Designs API](https://apis.io/apis/getfacade-ai/getfacade-ai-designs-api/) — A design groups a main view with the renders made from it.
+- [GetFacade Estimates API](https://apis.io/apis/getfacade-ai/getfacade-ai-estimates-api/) — What the designed exterior costs, line by line, priced from the design itself.
+- [GetFacade Feedback API](https://apis.io/apis/getfacade-ai/getfacade-ai-feedback-api/) — Reporting a defect in this API back to the people who maintain it.
+- [GetFacade Jobs API](https://apis.io/apis/getfacade-ai/getfacade-ai-jobs-api/) — One list of everything queued across the account.
+- [GetFacade Reference API](https://apis.io/apis/getfacade-ai/getfacade-ai-reference-api/) — Read-only lists the render settings take ids from - palettes, styles, materials and manufacturer products.
+- [GetFacade Renders API](https://apis.io/apis/getfacade-ai/getfacade-ai-renders-api/) — The design worked out on one view and shown as an image. Queued, then polled.
+- [GetFacade Views API](https://apis.io/apis/getfacade-ai/getfacade-ai-views-api/) — Exterior photos of a building, uploaded and validated before they can be rendered.
+- [GetFacade Wallet API](https://apis.io/apis/getfacade-ai/getfacade-ai-wallet-api/) — What this key may still spend, whether the next paid call will be accepted, and how it refills.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [GetFacade Agentic Access](https://apis.io/agentic-access/getfacade-ai/getfacade-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AgentWallet](https://apis.io/schemas/getfacade-ai/getfacade-ai-agent-wallet/)
+- [Render](https://apis.io/schemas/getfacade-ai/getfacade-ai-render/)
+- [Resource](https://apis.io/schemas/getfacade-ai/getfacade-ai-resource/)
+- [ToMany](https://apis.io/schemas/getfacade-ai/getfacade-ai-to-many/)
+- [Upload](https://apis.io/schemas/getfacade-ai/getfacade-ai-upload/)
+- [UploadPolicy](https://apis.io/schemas/getfacade-ai/getfacade-ai-upload-policy/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Getfacade Ai Context](https://apis.io/jsonld/getfacade-ai/getfacade-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GetFacade API Rules](https://apis.io/rules/getfacade-ai/getfacade-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GetFacade Authentication](https://apis.io/security/getfacade-ai/getfacade-ai-authentication/)
+- [GetFacade Domain Security](https://apis.io/security/getfacade-ai/getfacade-ai-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [GetFacade Scopes](https://apis.io/scopes/getfacade-ai/getfacade-ai-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GetFacade Plans Pricing](https://apis.io/plans/getfacade-ai/getfacade-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://getfacade.ai/)
+- [Documentation](https://getfacade.ai/agents)
+- [Getting started](https://getfacade.ai/pro)
+- [API reference](https://getfacade.ai/openapi/agent-api.yaml)
+- [Pricing](https://app.getfacade.ai/legal/pricing)
+- [Support](https://getfacade.ai/help)
+- [Blog](https://getfacade.ai/guides)
+- [Terms of service](https://getfacade.ai/terms)
+- [Privacy policy](https://getfacade.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 58.9** — strong · rubric 0.43.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 66.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 51.5 |
+
+**Agent readiness 58.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 31.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getfacade-ai/](https://apis.io/providers/getfacade-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GetFacade: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/getfacade-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
